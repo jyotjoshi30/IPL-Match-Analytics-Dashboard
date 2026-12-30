@@ -35,4 +35,3 @@ Multi-season sports datasets span changing tournament formats, franchise rebrand
 ### 🖼️ Dashboard Preview
 
 ![IPL Executive Dashboard Overview](screenshots/dashboard_overview.png)
-![IPL Toss, Finals & Franchise Trends](screenshots/dashboard_trends.png)
